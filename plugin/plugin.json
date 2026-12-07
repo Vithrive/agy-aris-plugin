@@ -1,0 +1,17 @@
+{
+  "name": "aris",
+  "displayName": "ARIS",
+  "version": "1.0.0",
+  "description": "ARIS 科研自动化工作流与命令组装工作台（含 87 个子技能 + 人在环路修订 + 隔离想法验证），支持 W1–W7 全流程编排、参数配置、一键复制与发送。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 ARIS 工作台面板，组装一条 idea-discovery 或 research-pipeline 命令",
+    "使用 ARIS 对当前研究方向进行文献综述与新颖性查新（research-lit + novelty-check）",
+    "使用 human-in-loop-refine 结合参考论文修订当前研究方案并隔离验证"
+  ],
+  "author": {
+    "name": "wanshuiyin"
+  },
+  "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+}

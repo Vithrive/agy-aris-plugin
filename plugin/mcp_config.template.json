@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "workbench": {
+      "command": "{{PYTHON_EXE}}",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/bin/aris_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "ARIS_GPU_PYTHON": "{{GPU_PYTHON}}"
+      }
+    }
+  }
+}
